@@ -247,7 +247,7 @@ void create_cancer_cells( void )
 	cancer_cell.phenotype.volume.calcification_rate = 0;
 	cancer_cell.phenotype.mechanics.cell_cell_repulsion_strength = 0.35*cancer_cell.phenotype.mechanics.cell_cell_repulsion_strength;
 	
-	//update phenoypt
+	//update phenotype
 	cancer_cell.functions.update_phenotype = cancer_cell_proliferation_infection_movement;
 	
 	cancer_cell.name = "cancer cell";
@@ -782,7 +782,7 @@ void infection_dynamics( Cell* pCell, Phenotype& phenotype, double dt )
 	double p = pCell->nearest_density_vector()[virus_signal_index];
 	double u = parameters.doubles("u_g");
 	double Vvoxel = microenvironment.mesh.voxels[0].volume;//volume of voxel
-	double nstar = parameters.doubles("m_half");//10;//infection threshol
+	double nstar = parameters.doubles("m_half");//10;//infection threshold
 	double alp = parameters.doubles("alpha");//1000;//virus burst number
 	double nu = parameters.doubles("gamma");
 	double pmax = parameters.doubles("rho_max");//0.0125;
@@ -1220,7 +1220,7 @@ std::vector<std::string> colouring_by_intracellular_virus_amount( Cell* pCell )
 	if(pCell->type==1 && pCell->phenotype.death.dead==false)
 		{
 			int oncoprotein = (int) round( (1.0/(p_max-p_min)) * (pCell->phenotype.molecular.internalized_total_substrates[v_index]-p_min) * 255.0 ); 
-			char szTempString [128]; // ceates a character array that can store 128
+			char szTempString [128]; // creates a character array that can store 128
 			sprintf( szTempString , "rgb(%u,%u,%u)", oncoprotein, oncoprotein, 255-oncoprotein ); // puts oncoprotein, oncoprotein and 255-oncoprotein in place of u u u
 			
 			
@@ -1267,7 +1267,7 @@ std::vector<std::string> colouring_by_intracellular_virus_amount( Cell* pCell )
 				int oncoprotein2 = (int) round((180-69)*(1.0/(p_max-p_min)) * (n_I-1)); 
 				int oncoprotein3 = (int) round((140-19)*(1.0/(p_max-p_min)) * (n_I-1)); 
 				
-				char szTempString [128]; // ceates a character array that can store 128
+				char szTempString [128]; // creates a character array that can store 128
 				sprintf( szTempString , "rgb(%u,%u,%u)", 210-oncoprotein1, 180-oncoprotein2, 140-oncoprotein3); // puts oncoprotein, oncoprotein and 255-oncoprotein in place of u u u
 				
 				output[0].assign( szTempString );
@@ -1308,7 +1308,7 @@ std::vector<std::string> colouring_by_intracellular_virus_amount( Cell* pCell )
 
 std::vector<double> go_times_cumulative()
 {
-	// setting up distributions for movement and persistance of cells
+	// setting up distributions for movement and persistence of cells
 	std::vector<double> go_times_cumul(8);
     go_times_cumul[0] = 0.01;
 	go_times_cumul[1] = 0.962;
