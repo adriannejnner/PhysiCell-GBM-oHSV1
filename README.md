@@ -1,6 +1,6 @@
 # Agent-based computational modelling of glioblastoma predicts that stromal density is central to oncolytic virus efficacy
 
-This code accompanies the paper submitted to iScience "Agent-based computational modelling of glioblastoma predicts that stromal density is central to oncolytic virus efficacy" a nanoHub simualtion of this code can be found at https://nanohub.org/tools/ohsv1gbmapp.
+This code accompanies the paper submitted to iScience "Agent-based computational modelling of glioblastoma predicts that stromal density is central to oncolytic virus efficacy" a nanoHub simulation of this code can be found at https://nanohub.org/tools/ohsv1gbmapp.
 
 The code uses PhysiCell: an Open Source Physics-Based Cell Simulator for 3-D Multicellular systems
 
@@ -13,7 +13,7 @@ Visit http://MathCancer.org/blog for the latest tutorials and help.
 **Release date:** 20 August 2019
 
 ## Overview: 
-The code is an agent-based computational model of glioblastoma tumours predicting the efficacy of oHSV-1 (Herpes Simplex Oncolytic virus). The model describes the individual interactions between glioblastoma, stromal, CD4+ T and CD8+ T cells. Proliferating glioblastoma cells become infected by oHSV-1, changing phenotype to infected cells. CD4+T cells become actived by the presence of infected cells and secrete chemokine which recruits CD8+ T cells thorugh chemotaxis. CD8+ T cells then induce apoptosis in infected cells and/or tumour cells depending on the antigen specificity. Each cell is modelled as an agent and equipped with an independent state and set of rules dictating its behaviour based on load environmental conditions (i.e. chemokine and virus concentrations) and cell-cell interactions wit virus and chemokine modelled as a diffusing field. 
+The code is an agent-based computational model of glioblastoma tumours predicting the efficacy of oHSV-1 (Herpes Simplex Oncolytic virus). The model describes the individual interactions between glioblastoma, stromal, CD4+ T and CD8+ T cells. Proliferating glioblastoma cells become infected by oHSV-1, changing phenotype to infected cells. CD4+T cells become activated by the presence of infected cells and secrete chemokine which recruits CD8+ T cells through chemotaxis. CD8+ T cells then induce apoptosis in infected cells and/or tumour cells depending on the antigen specificity. Each cell is modelled as an agent and equipped with an independent state and set of rules dictating its behaviour based on local environmental conditions (i.e. chemokine and virus concentrations) and cell-cell interactions with virus and chemokine modelled as a diffusing field. 
 ![image](https://user-images.githubusercontent.com/48768705/146128391-5f090985-7f1b-4cd5-aa09-495ead8d8270.png)
 
 ### Key makefile rules:
@@ -37,4 +37,4 @@ The code is an agent-based computational model of glioblastoma tumours predictin
 Once the model has been compiled, to run simply run .\GBM_OV_immune_stroma_patchy.exe
 
 ### Changing dense:sparse configurations
-To change the configuration of dense to sparse regions of the GBM, simplfy change the "proportion" and update the corresponding "kappa". 
+To change the configuration of dense to sparse regions of the GBM, simply change the "proportion" and update the corresponding "kappa". 

@@ -202,7 +202,7 @@
 		<!-- for stroma cells -->
 		<R_cell_stroma type="double" units="micron">7.5</R_cell_stroma><!-- stroma_radius -->
 		<V_N_stroma type="double" units="micron^3">500</V_N_stroma><!-- CD8 cell nuclear volume -->
-		<N_stroma_sparse type="int" units="cells">14306</N_stroma_sparse><!-- initial_stroma_cells_spars -->
+		<N_stroma_sparse type="int" units="cells">14306</N_stroma_sparse><!-- initial_stroma_cells_sparse -->
 		<N_stroma_dense type="int" units="cells">2861</N_stroma_dense> <!-- initial_stroma_cells_dense -->
 		<u_s type="double" units="1/min">1</u_s> <!-- stroma_virus_uptake_rate -->
 		
